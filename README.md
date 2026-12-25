@@ -28,12 +28,16 @@ next to nothing:
 | The always-on service | Measured |
 |---|---|
 | Memory | **under 10 MB** (8 MB on a busy desktop) |
-| CPU while you work | **under 0.2% of one core** |
+| CPU, with the top bar showing | **under 0.2% of one core** |
 | Answering the top bar | **about 1 ms** |
 | Scanning over 500 processes, only when you ask | **about 0.15 s** |
 | Size on disk | **2.3 MB** |
 
-<sub>Perch 0.2.4 on Fedora 45 with 24 threads. CI fails if the service reaches 10 MB of memory or 0.3% of a core.</sub>
+The full window is a separate program that costs nothing until you open it. While it is open it lists every process
+every two seconds, so expect more: about 5% of one core for the service and 320 MB of memory for the window on the
+same computer. Close it and that is gone.
+
+<sub>Perch 0.2.4 on Fedora 45 with 24 threads and an NVIDIA graphics card. CI fails if the service reaches 10 MB of memory or 0.3% of a core.</sub>
 
 ## Features
 
