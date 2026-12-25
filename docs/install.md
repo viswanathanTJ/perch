@@ -1,6 +1,8 @@
 # Install Perch
 
-Needs GNOME 45 or newer.
+Needs GNOME 45 or newer. Get the package for your system from the
+[latest release](https://github.com/viswanathanTJ/perch/releases/latest): the `.rpm` is for Fedora 44 and 45,
+the `.deb` for Ubuntu 26.04.
 
 ## Ubuntu
 
