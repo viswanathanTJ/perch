@@ -27,7 +27,7 @@ next to nothing:
 
 | The always-on service | Measured |
 |---|---|
-| Memory | **about 7 MB** |
+| Memory | **under 10 MB** (8 MB on a busy desktop) |
 | CPU while you work | **under 0.2% of one core** |
 | Answering the top bar | **about 1 ms** |
 | Scanning over 500 processes, only when you ask | **about 0.15 s** |
