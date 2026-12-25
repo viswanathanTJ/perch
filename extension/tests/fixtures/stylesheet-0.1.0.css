@@ -1,0 +1,75 @@
+/* Text is sized in pt (px x 0.75 of the mockup) so that Large Text scales it like the rest of the panel. */
+.perch-button { -natural-hpadding: 2px; -minimum-hpadding: 2px; }
+.perch-bar { spacing: 12px; padding: 0 4px 0 10px; font-size: 9.38pt; font-weight: 600; font-feature-settings: "tnum"; }
+.perch-item { spacing: 5px; }
+.perch-item-tight { spacing: 4px; }
+.perch-word { font-size: 7.88pt; font-weight: 600; letter-spacing: 0.5px; color: #b4b4b4; }
+.perch-value { color: #f2f2f2; }
+.perch-amber { color: #f5c211; }
+.perch-red { background-color: #c01c28; color: #ffffff; border-radius: 6px; padding: 1px 6px; }
+
+.perch-icon { width: 14px; height: 14px; }
+.perch-ring { width: 14px; height: 14px; }
+.perch-vbar { width: 5px; height: 14px; }
+.perch-graph { width: 30px; height: 14px; }
+.perch-arrow { width: 8px; height: 8px; }
+.perch-arrow-large { width: 9px; height: 9px; }
+
+.perch-net-pill { spacing: 7px; padding: 0 8px; height: 19.5pt; border-radius: 9px; }
+.perch-net-pill.perch-open { background-color: rgba(255, 255, 255, 0.18); }
+.perch-rate { font-size: 8.25pt; font-weight: 500; color: #d4d4d4; }
+.perch-rate-large { font-size: 8.62pt; }
+.perch-rate-row { spacing: 6px; height: 9pt; }
+.perch-rates-inline { spacing: 7px; }
+.perch-rate-inline { spacing: 4px; }
+.perch-letter { font-size: 7.12pt; font-weight: 700; width: 1.1em; color: #d4d4d4; }
+.perch-io { margin-left: 7px; }
+
+.perch-arrow-tip { width: 16px; height: 9px; }
+.perch-card {
+    width: 682px;
+    spacing: 18px;
+    padding: 16px 18px 18px 18px;
+    background-color: #2e2e2e;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+    color: #f2f2f2;
+    font-size: 9.75pt;
+    font-weight: 400;
+    font-feature-settings: "tnum";
+}
+.perch-left { width: 330px; spacing: 10px; }
+.perch-right { width: 315px; spacing: 14px; }
+.perch-divider { width: 1px; background-color: rgba(255, 255, 255, 0.1); }
+.perch-title { font-size: 9.75pt; font-weight: 600; }
+.perch-muted { font-size: 9pt; color: #a6a6a6; }
+.perch-strong { font-weight: 600; }
+.perch-heading { font-size: 8.25pt; font-weight: 600; letter-spacing: 0.5px; color: #a6a6a6; }
+
+.perch-row { padding: 5px 0; border: 0 solid rgba(255, 255, 255, 0.07); border-bottom-width: 1px; }
+.perch-head { padding: 5px 0 7px 0; }
+.perch-total { padding: 7px 0 0 0; border-bottom-width: 0; }
+.perch-col-name { width: 152px; }
+.perch-col { width: 89px; }
+.perch-app { spacing: 8px; width: 152px; }
+.perch-app-name { max-width: 124px; }
+.perch-letter-badge { width: 20px; height: 20px; border-radius: 5px; background-color: #474747; }
+.perch-letter-badge-text { font-size: 7.88pt; font-weight: 700; color: #e6e6e6; }
+
+.perch-grade { spacing: 7px; }
+.perch-dot { width: 8px; height: 8px; border-radius: 4px; background-color: #7a7a7a; }
+.perch-dot-good { background-color: #5bc8af; }
+.perch-dot-fair { background-color: #f5c211; }
+.perch-dot-poor { background-color: #ff5c4d; }
+.perch-scale-box { spacing: 5px; }
+.perch-scale { width: 315px; height: 18px; }
+.perch-captions { spacing: 3px; }
+.perch-caption { width: 103px; font-size: 8.25pt; font-weight: 500; color: #a6a6a6; }
+.perch-grid { spacing: 12px; }
+.perch-grid-row { spacing: 14px; }
+.perch-metric { width: 150px; spacing: 1px; }
+.perch-metric-value { font-size: 11.25pt; font-weight: 600; }
+.perch-metric-sub { font-size: 8.62pt; color: #a6a6a6; }
+.perch-text-amber { color: #f5c211; }
+.perch-text-red { color: #ff5c4d; }

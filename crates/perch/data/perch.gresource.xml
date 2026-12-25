@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/org/perch/Perch">
+    <file>style.css</file>
+    <file>preferences.css</file>
+    <file alias="icons/scalable/apps/org.perch.Perch.svg">icons/hicolor/scalable/apps/org.perch.Perch.svg</file>
+    <file alias="icons/symbolic/apps/org.perch.Perch-symbolic.svg">icons/hicolor/symbolic/apps/org.perch.Perch-symbolic.svg</file>
+    <file alias="icons/scalable/actions/perch-overview-symbolic.svg">icons/hicolor/scalable/actions/perch-overview-symbolic.svg</file>
+    <file alias="icons/scalable/actions/perch-apps-symbolic.svg">icons/hicolor/scalable/actions/perch-apps-symbolic.svg</file>
+    <file alias="icons/scalable/actions/perch-processes-symbolic.svg">icons/hicolor/scalable/actions/perch-processes-symbolic.svg</file>
+    <file alias="icons/scalable/actions/perch-startup-symbolic.svg">icons/hicolor/scalable/actions/perch-startup-symbolic.svg</file>
+    <file alias="icons/scalable/actions/perch-installed-symbolic.svg">icons/hicolor/scalable/actions/perch-installed-symbolic.svg</file>
+    <file alias="icons/scalable/actions/perch-cpu-symbolic.svg">icons/hicolor/scalable/actions/perch-cpu-symbolic.svg</file>
+    <file alias="icons/scalable/actions/perch-memory-symbolic.svg">icons/hicolor/scalable/actions/perch-memory-symbolic.svg</file>
+    <file alias="icons/scalable/actions/perch-gpu-symbolic.svg">icons/hicolor/scalable/actions/perch-gpu-symbolic.svg</file>
+    <file alias="icons/scalable/actions/perch-disk-symbolic.svg">icons/hicolor/scalable/actions/perch-disk-symbolic.svg</file>
+    <file alias="icons/scalable/actions/perch-network-symbolic.svg">icons/hicolor/scalable/actions/perch-network-symbolic.svg</file>
+    <file alias="icons/scalable/actions/perch-temperature-symbolic.svg">icons/hicolor/scalable/actions/perch-temperature-symbolic.svg</file>
+    <file alias="icons/scalable/actions/perch-battery-symbolic.svg">icons/hicolor/scalable/actions/perch-battery-symbolic.svg</file>
+    <file alias="icons/scalable/actions/perch-awake-symbolic.svg">icons/hicolor/scalable/actions/perch-awake-symbolic.svg</file>
+  </gresource>
+</gresources>

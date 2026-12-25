@@ -1,0 +1,122 @@
+{
+ "v": 3,
+ "attachments": {},
+ "boards": {
+  "Artboard-i89r.dc.html": {
+   "h": 1024,
+   "handmade": true,
+   "title": "Desktop: top bar + Memory tab",
+   "w": 1440,
+   "x": 0,
+   "y": 0
+  },
+  "NetHover.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 880,
+   "h": 400,
+   "title": "Hover on the health ring"
+  },
+  "DesignNotes.dc.html": {
+   "x": 1520,
+   "y": 520,
+   "w": 440,
+   "h": 380,
+   "title": "Design notes"
+  },
+  "About.dc.html": {
+   "x": 2040,
+   "y": 520,
+   "w": 360,
+   "h": 380,
+   "title": "About",
+   "radius": 14
+  },
+  "TopBarStates.dc.html": {
+   "x": 2480,
+   "y": 0,
+   "w": 760,
+   "h": 1000,
+   "title": "Indicator layouts and states"
+  },
+  "CpuTab.dc.html": {
+   "x": 0,
+   "y": 1144,
+   "w": 1080,
+   "h": 820,
+   "title": "CPU",
+   "radius": 12
+  },
+  "DiskTab.dc.html": {
+   "x": 1160,
+   "y": 1144,
+   "w": 1080,
+   "h": 820,
+   "title": "Disk",
+   "radius": 12
+  },
+  "NetworkTab.dc.html": {
+   "x": 2320,
+   "y": 1144,
+   "w": 1080,
+   "h": 820,
+   "title": "Network",
+   "radius": 12
+  },
+  "IdleTab.dc.html": {
+   "x": 3480,
+   "y": 1144,
+   "w": 1080,
+   "h": 820,
+   "title": "Idle",
+   "radius": 12
+  },
+  "IdleEmpty.dc.html": {
+   "x": 4640,
+   "y": 1144,
+   "w": 1080,
+   "h": 820,
+   "title": "Idle, empty",
+   "radius": 12
+  },
+  "Settings.dc.html": {
+   "x": 0,
+   "y": 2084,
+   "w": 1080,
+   "h": 1000,
+   "title": "Preferences",
+   "radius": 12,
+   "is_interactive": true
+  },
+  "Overview.dc.html": {
+   "x": 1160,
+   "y": 2084,
+   "w": 1440,
+   "h": 1040,
+   "title": "Overview"
+  }
+ },
+ "createdOnFiles": {
+  "at": "2026-12-16T06:38:45.716Z",
+  "v": 1
+ },
+ "designSystems": [],
+ "launch": {},
+ "notes": {},
+ "order": [
+  "Artboard-i89r.dc.html",
+  "NetHover.dc.html",
+  "DesignNotes.dc.html",
+  "About.dc.html",
+  "TopBarStates.dc.html",
+  "CpuTab.dc.html",
+  "DiskTab.dc.html",
+  "NetworkTab.dc.html",
+  "IdleTab.dc.html",
+  "IdleEmpty.dc.html",
+  "Settings.dc.html",
+  "Overview.dc.html"
+ ],
+ "pages": [],
+ "title": "Design"
+}

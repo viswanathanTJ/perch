@@ -1,0 +1,25 @@
+mod about;
+mod apps;
+mod canvas;
+mod card;
+mod glass;
+mod graph;
+mod installed;
+mod legend;
+mod overview;
+mod panel_view;
+mod preferences;
+mod preview;
+mod procs;
+mod resource;
+mod search;
+mod sidebar;
+mod snapshot;
+mod spark;
+mod startup;
+mod text;
+mod theme;
+mod tile;
+mod window;
+
+pub use window::Window;

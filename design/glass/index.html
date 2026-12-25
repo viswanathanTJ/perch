@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Perch: glass cards</title>
+<meta name="claude:search" content="Clickable design for Perch, a system monitor for GNOME desktops: a sidebar with live values, glass cards with graphs and plain-language explanations, usage by app, an app table with status and age, CPU threads, startup apps, installed apps, keep awake and top bar options. Sample data, light and dark.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="icons"></defs></svg>
+<div id="panel" aria-label="GNOME top bar (sample)"><div data-zone="left"><span>Activities</span></div><div data-zone="center"><span id="clock"></span></div><div data-zone="right"></div></div>
+<div id="pop" hidden></div>
+<main id="win" aria-label="Perch"></main>
+<div id="tip" hidden></div><dialog id="dlg"></dialog><div id="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script><script src="app.js"></script></body></html>

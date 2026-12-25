@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Design notes: keeping the app light</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+body{margin:0}
+button,input{font:inherit}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.t{border-collapse:separate;border-spacing:0;overflow:clip;table-layout:fixed}
+.t td,.t th{border-bottom:1px solid rgba(255,255,255,0.07)}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
+.t tfoot td,.t tfoot th{border-bottom:0;border-top:1px solid rgba(255,255,255,0.12)}
+
+</style>
+</helmet>
+<div style="width: 440px; height: 380px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; padding: 28px; background: #242424; color: #f2f2f2; font-family: 'Inter', 'Adwaita Sans', 'Cantarell', system-ui, sans-serif; font-size: 13.5px; line-height: 1.45">
+<h1 style="margin: 0; font-size: 17px; font-weight: 600">Keeping the app light</h1>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px"><li style="display: flex; gap: 10px; align-items: flex-start"><span style="color: #5bc8af; display: flex; padding-top: 2px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M3 8.5 6.5 12 13 4.5"></path></svg></span><span>Native Rust: GTK4 window plus a tray indicator. No Electron, no webview.</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><span style="color: #5bc8af; display: flex; padding-top: 2px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M3 8.5 6.5 12 13 4.5"></path></svg></span><span>Reads /proc directly; no helper daemon.</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><span style="color: #5bc8af; display: flex; padding-top: 2px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M3 8.5 6.5 12 13 4.5"></path></svg></span><span>Top bar refreshes every 2 s.</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><span style="color: #5bc8af; display: flex; padding-top: 2px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M3 8.5 6.5 12 13 4.5"></path></svg></span><span>Process scan runs only while the window is open.</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><span style="color: #5bc8af; display: flex; padding-top: 2px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M3 8.5 6.5 12 13 4.5"></path></svg></span><span>Per-app network from kernel socket stats, no root needed.</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><span style="color: #5bc8af; display: flex; padding-top: 2px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M3 8.5 6.5 12 13 4.5"></path></svg></span><span>Target footprint: 10–15 MB RAM.</span></li></ul>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 440, "height": 380}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

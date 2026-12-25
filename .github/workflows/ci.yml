@@ -1,0 +1,56 @@
+name: ci
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { distro: ubuntu, image: "ubuntu:26.04" }
+          - { distro: fedora, image: "fedora:44" }
+    runs-on: ubuntu-latest
+    container: ${{ matrix.image }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - run: sh packaging/build-deps.sh ${{ matrix.distro }}
+      - run: cargo fmt --all --check
+      - run: cargo clippy --workspace --all-targets --locked -- -D warnings
+      - run: dbus-run-session -- cargo test --workspace --locked
+      - run: scripts/package.sh --here ${{ matrix.distro }}
+      - run: sh packaging/rss-check.sh target/release/perchd
+      # 77 means the runner was too busy to tell.
+      - run: sh packaging/idle-check.sh target/release/perchd || [ $? -eq 77 ]
+      # Only hands the package to the next job; nothing is released.
+      - uses: actions/upload-artifact@v7
+        with:
+          name: perch-${{ matrix.distro }}
+          path: dist/
+          retention-days: 1
+          if-no-files-found: error
+
+  # A second, bare container: the build one already has the libraries, which would
+  # hide a dependency the package forgot to declare.
+  install-check:
+    needs: build
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { distro: ubuntu, image: "ubuntu:26.04" }
+          - { distro: fedora, image: "fedora:44" }
+    runs-on: ubuntu-latest
+    container: ${{ matrix.image }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: perch-${{ matrix.distro }}
+          path: dist
+      - run: scripts/check-install.sh --here ${{ matrix.distro }}

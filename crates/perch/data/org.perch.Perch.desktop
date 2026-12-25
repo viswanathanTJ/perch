@@ -1,0 +1,20 @@
+[Desktop Entry]
+Type=Application
+Name=Perch
+GenericName=System Monitor
+Comment=See what uses your computer and stop what was forgotten
+Exec=perch
+Icon=org.perch.Perch
+Terminal=false
+Categories=GNOME;GTK;System;Monitor;
+Keywords=system;monitor;process;task;memory;cpu;disk;network;battery;gpu;idle;unused;forgotten;
+StartupNotify=true
+Actions=idle;preferences;
+
+[Desktop Action idle]
+Name=Show Unused Apps
+Exec=perch --tab idle
+
+[Desktop Action preferences]
+Name=Preferences
+Exec=perch --preferences

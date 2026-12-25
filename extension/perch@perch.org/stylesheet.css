@@ -1,0 +1,212 @@
+/* Text is sized in pt (px x 0.75 of the mockup) so that Large Text scales it like the rest of the panel. */
+.perch2-button { -natural-hpadding: 2px; -minimum-hpadding: 2px; }
+.perch2-bar { padding: 0 0 0 4px; font-size: 9.38pt; font-weight: 600; font-feature-settings: "tnum"; }
+.perch2-slot { padding: 0 6px; }
+.perch2-item { spacing: 5px; }
+.perch2-item-tight { spacing: 4px; }
+.perch2-word { font-size: 7.88pt; font-weight: 600; letter-spacing: 0.5px; }
+.perch2-amber { color: #f5c211; }
+.perch2-on-light .perch2-amber { color: #8a5a00; }
+.perch2-red { background-color: #c01c28; color: #ffffff; border-radius: 6px; padding: 1px 6px; }
+
+.perch2-icon { width: 14px; height: 14px; }
+/* A margin, not padding: a drawing is scaled to fill its padding too. */
+.perch2-cup, .perch2-plain { margin: 0 4px; }
+.perch2-ring { width: 14px; height: 14px; }
+.perch2-vbar { width: 5px; height: 14px; }
+.perch2-graph { width: 30px; height: 14px; }
+.perch2-arrow { width: 8px; height: 8px; }
+.perch2-arrow-large { width: 9px; height: 9px; }
+
+.perch2-pill { height: 19.5pt; border-radius: 9px; }
+.perch2-pill.perch2-open { background-color: rgba(255, 255, 255, 0.18); }
+.perch2-on-light .perch2-pill.perch2-open { background-color: rgba(0, 0, 0, 0.12); }
+.perch2-net-pill { spacing: 7px; }
+.perch2-rate { font-size: 8.25pt; font-weight: 500; }
+.perch2-rate-large { font-size: 8.62pt; }
+.perch2-rate-row { spacing: 6px; height: 9pt; }
+.perch2-rates-inline { spacing: 7px; }
+.perch2-rate-inline { spacing: 4px; }
+
+/* The panels are dark as written; .perch2-light further down recolours them. Nearly opaque,
+   because the shell cannot blur what is behind a rounded card. */
+.perch2-card {
+    spacing: 26px;
+    padding: 15px 17px;
+    background-color: rgba(28, 36, 47, 0.96);
+    /* Two pixels, so that the edge turning blue under the keyboard is easy to see. */
+    border: 2px solid rgba(255, 255, 255, 0.17);
+    border-radius: 18px;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
+    color: #f1f5f9;
+    font-size: 10.5pt;
+    font-weight: 400;
+    font-feature-settings: "tnum";
+}
+.perch2-card:focus { border-color: #a5d4ff; }
+/* Widths around text are in em, so that Large Text widens them with it. */
+.perch2-column { width: 23.6em; spacing: 6px; }
+.perch2-network-card .perch2-list-column { width: 27.4em; }
+.perch2-health-column { width: 20.7em; }
+.perch2-header { spacing: 12px; }
+.perch2-title { font-size: 13.5pt; font-weight: 700; }
+.perch2-value-now { font-size: 10.5pt; font-weight: 700; }
+.perch2-muted { font-size: 9.75pt; color: #b3bfcc; }
+.perch2-strong { font-weight: 600; }
+.perch2-split { font-size: 8.25pt; }
+.perch2-heading { font-size: 8.25pt; font-weight: 600; letter-spacing: 0.5px; color: #b3bfcc; }
+.perch2-spark { height: 38px; color: #f1f5f9; }
+.perch2-legend { spacing: 16px; }
+.perch2-key { spacing: 6px; }
+.perch2-key-dot { width: 10px; height: 10px; border-radius: 3px; }
+.perch2-key-disk-0 { background-color: #4fcbd6; }
+.perch2-key-disk-1 { background-color: #f2c063; }
+.perch2-key-network-0 { background-color: #67d68f; }
+.perch2-key-network-1 { background-color: #bda0fb; }
+
+.perch2-row { spacing: 9px; padding: 3px 0; min-height: 28px; border: 0 solid rgba(255, 255, 255, 0.1); border-top-width: 1px; }
+.perch2-head { min-height: 18px; border-top-width: 0; }
+/* Room for the overlay scroll bar, in every row so that the columns line up. */
+.perch2-list-column .perch2-row { padding-right: 8px; }
+.perch2-col-value { width: 5.5em; }
+.perch2-tile { width: 22px; height: 22px; border-radius: 7px; }
+.perch2-tile-letter { font-size: 8.25pt; font-weight: 700; }
+.perch2-hue-0 { background-color: rgba(90, 165, 255, 0.3); }
+.perch2-hue-1 { background-color: rgba(53, 201, 189, 0.3); }
+.perch2-hue-2 { background-color: rgba(245, 184, 61, 0.3); }
+.perch2-hue-3 { background-color: rgba(255, 125, 89, 0.3); }
+.perch2-hue-4 { background-color: rgba(177, 140, 255, 0.3); }
+.perch2-hue-5 { background-color: rgba(162, 209, 73, 0.3); }
+.perch2-hue-6 { background-color: rgba(250, 132, 189, 0.3); }
+.perch2-hue-7 { background-color: rgba(135, 148, 161, 0.35); }
+
+/* As tall as a button, so that a protected row does not stand out by its height. */
+.perch2-action { width: 5.5em; height: 18pt; }
+.perch2-stop { width: 6em; height: 18pt; border-radius: 9px; font-size: 9pt; font-weight: 600; background-color: rgba(255, 255, 255, 0.09); color: #f1f5f9; border: 2px solid transparent; }
+.perch2-stop:hover { background-color: rgba(255, 255, 255, 0.18); }
+.perch2-stop-sure, .perch2-stop-sure:hover { background-color: #c01c28; color: #ffffff; }
+.perch2-stop-stopping, .perch2-stop-stopped { background-color: transparent; color: #b3bfcc; }
+.perch2-stop-failed { background-color: transparent; color: #ff8a7d; }
+.perch2-stop:focus { border-color: #a5d4ff; }
+.perch2-lock { icon-size: 13px; margin-right: 30px; color: #b3bfcc; }
+
+.perch2-scale { spacing: 4px; padding: 6px 0; }
+.perch2-segment { font-size: 9.75pt; color: #b3bfcc; padding-top: 4px; border: 0 solid rgba(255, 255, 255, 0.14); border-top-width: 7px; }
+.perch2-segment-on { color: #f1f5f9; font-weight: 700; }
+.perch2-segment-good.perch2-segment-on { border-color: #6fdba0; }
+.perch2-segment-fair.perch2-segment-on { border-color: #ffc46b; }
+.perch2-segment-poor.perch2-segment-on { border-color: #ff8a7d; }
+.perch2-fact { spacing: 14px; padding: 5px 0; border: 0 solid rgba(255, 255, 255, 0.1); border-bottom-width: 1px; }
+.perch2-fact-value { font-size: 9.75pt; font-weight: 600; max-width: 13em; }
+.perch2-text-amber { color: #ffc46b; }
+.perch2-text-red { color: #ff8a7d; }
+
+.perch2-light .perch2-card { background-color: rgba(245, 248, 251, 0.96); border-color: rgba(22, 32, 43, 0.16); color: #16202b; box-shadow: 0 14px 34px rgba(0, 0, 0, 0.28); }
+.perch2-light .perch2-card:focus { border-color: #14598f; }
+.perch2-light .perch2-muted, .perch2-light .perch2-heading, .perch2-light .perch2-lock,
+.perch2-light .perch2-segment { color: #475566; }
+.perch2-light .perch2-segment-on { color: #16202b; }
+.perch2-light .perch2-spark { color: #16202b; }
+.perch2-light .perch2-row, .perch2-light .perch2-fact, .perch2-light .perch2-segment { border-color: rgba(22, 32, 43, 0.13); }
+.perch2-light .perch2-segment-good.perch2-segment-on { border-color: #176b41; }
+.perch2-light .perch2-segment-fair.perch2-segment-on { border-color: #8a4b00; }
+.perch2-light .perch2-segment-poor.perch2-segment-on { border-color: #c01c28; }
+.perch2-light .perch2-key-disk-0 { background-color: #0e7480; }
+.perch2-light .perch2-key-disk-1 { background-color: #9a5a00; }
+.perch2-light .perch2-key-network-0 { background-color: #1f7d45; }
+.perch2-light .perch2-key-network-1 { background-color: #7a4bc0; }
+.perch2-light .perch2-hue-0 { background-color: rgba(31, 105, 200, 0.22); }
+.perch2-light .perch2-hue-1 { background-color: rgba(11, 127, 123, 0.22); }
+.perch2-light .perch2-hue-2 { background-color: rgba(167, 106, 0, 0.22); }
+.perch2-light .perch2-hue-3 { background-color: rgba(194, 64, 31, 0.22); }
+.perch2-light .perch2-hue-4 { background-color: rgba(118, 69, 196, 0.22); }
+.perch2-light .perch2-hue-5 { background-color: rgba(75, 122, 19, 0.22); }
+.perch2-light .perch2-hue-6 { background-color: rgba(181, 48, 123, 0.22); }
+.perch2-light .perch2-hue-7 { background-color: rgba(119, 131, 143, 0.25); }
+.perch2-light .perch2-text-amber { color: #8a4b00; }
+.perch2-light .perch2-text-red { color: #c01c28; }
+.perch2-light .perch2-stop { background-color: rgba(22, 32, 43, 0.08); color: #16202b; }
+.perch2-light .perch2-stop:hover { background-color: rgba(22, 32, 43, 0.16); }
+.perch2-light .perch2-stop-sure, .perch2-light .perch2-stop-sure:hover { background-color: #c01c28; color: #ffffff; }
+.perch2-light .perch2-stop-stopping, .perch2-light .perch2-stop-stopped { background-color: transparent; color: #475566; }
+.perch2-light .perch2-stop-failed { background-color: transparent; color: #c01c28; }
+.perch2-light .perch2-stop:focus { border-color: #14598f; }
+
+/* The 0.1.0 rules, unchanged. Between an upgrade and the next login the shell still runs
+   0.1.0's code, and reads this file again each time the screen is unlocked. 0.2's classes are
+   all perch2-, so neither set of rules reaches the other's widgets. These can go in 0.3. */
+/* Text is sized in pt (px x 0.75 of the mockup) so that Large Text scales it like the rest of the panel. */
+.perch-button { -natural-hpadding: 2px; -minimum-hpadding: 2px; }
+.perch-bar { spacing: 12px; padding: 0 4px 0 10px; font-size: 9.38pt; font-weight: 600; font-feature-settings: "tnum"; }
+.perch-item { spacing: 5px; }
+.perch-item-tight { spacing: 4px; }
+.perch-word { font-size: 7.88pt; font-weight: 600; letter-spacing: 0.5px; color: #b4b4b4; }
+.perch-value { color: #f2f2f2; }
+.perch-amber { color: #f5c211; }
+.perch-red { background-color: #c01c28; color: #ffffff; border-radius: 6px; padding: 1px 6px; }
+
+.perch-icon { width: 14px; height: 14px; }
+.perch-ring { width: 14px; height: 14px; }
+.perch-vbar { width: 5px; height: 14px; }
+.perch-graph { width: 30px; height: 14px; }
+.perch-arrow { width: 8px; height: 8px; }
+.perch-arrow-large { width: 9px; height: 9px; }
+
+.perch-net-pill { spacing: 7px; padding: 0 8px; height: 19.5pt; border-radius: 9px; }
+.perch-net-pill.perch-open { background-color: rgba(255, 255, 255, 0.18); }
+.perch-rate { font-size: 8.25pt; font-weight: 500; color: #d4d4d4; }
+.perch-rate-large { font-size: 8.62pt; }
+.perch-rate-row { spacing: 6px; height: 9pt; }
+.perch-rates-inline { spacing: 7px; }
+.perch-rate-inline { spacing: 4px; }
+.perch-letter { font-size: 7.12pt; font-weight: 700; width: 1.1em; color: #d4d4d4; }
+.perch-io { margin-left: 7px; }
+
+.perch-arrow-tip { width: 16px; height: 9px; }
+.perch-card {
+    width: 682px;
+    spacing: 18px;
+    padding: 16px 18px 18px 18px;
+    background-color: #2e2e2e;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+    color: #f2f2f2;
+    font-size: 9.75pt;
+    font-weight: 400;
+    font-feature-settings: "tnum";
+}
+.perch-left { width: 330px; spacing: 10px; }
+.perch-right { width: 315px; spacing: 14px; }
+.perch-divider { width: 1px; background-color: rgba(255, 255, 255, 0.1); }
+.perch-title { font-size: 9.75pt; font-weight: 600; }
+.perch-muted { font-size: 9pt; color: #a6a6a6; }
+.perch-strong { font-weight: 600; }
+.perch-heading { font-size: 8.25pt; font-weight: 600; letter-spacing: 0.5px; color: #a6a6a6; }
+
+.perch-row { padding: 5px 0; border: 0 solid rgba(255, 255, 255, 0.07); border-bottom-width: 1px; }
+.perch-head { padding: 5px 0 7px 0; }
+.perch-total { padding: 7px 0 0 0; border-bottom-width: 0; }
+.perch-col-name { width: 152px; }
+.perch-col { width: 89px; }
+.perch-app { spacing: 8px; width: 152px; }
+.perch-app-name { max-width: 124px; }
+.perch-letter-badge { width: 20px; height: 20px; border-radius: 5px; background-color: #474747; }
+.perch-letter-badge-text { font-size: 7.88pt; font-weight: 700; color: #e6e6e6; }
+
+.perch-grade { spacing: 7px; }
+.perch-dot { width: 8px; height: 8px; border-radius: 4px; background-color: #7a7a7a; }
+.perch-dot-good { background-color: #5bc8af; }
+.perch-dot-fair { background-color: #f5c211; }
+.perch-dot-poor { background-color: #ff5c4d; }
+.perch-scale-box { spacing: 5px; }
+.perch-scale { width: 315px; height: 18px; }
+.perch-captions { spacing: 3px; }
+.perch-caption { width: 103px; font-size: 8.25pt; font-weight: 500; color: #a6a6a6; }
+.perch-grid { spacing: 12px; }
+.perch-grid-row { spacing: 14px; }
+.perch-metric { width: 150px; spacing: 1px; }
+.perch-metric-value { font-size: 11.25pt; font-weight: 600; }
+.perch-metric-sub { font-size: 8.62pt; color: #a6a6a6; }
+.perch-text-amber { color: #f5c211; }
+.perch-text-red { color: #ff5c4d; }

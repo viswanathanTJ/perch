@@ -1,0 +1,15 @@
+[package]
+name = "perch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+perch-proto.workspace = true
+serde_json.workspace = true
+gtk = { package = "gtk4", version = "0.10", features = ["v4_14"] }
+adw = { package = "libadwaita", version = "0.8", features = ["v1_5"] }
+
+# Only the fake daemon in examples/ speaks zbus; the window itself uses GIO's D-Bus.
+[dev-dependencies]
+zbus.workspace = true

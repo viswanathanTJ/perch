@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.perch.Perch</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Perch</name>
+  <summary>A feather-light system monitor for GNOME</summary>
+  <description>
+    <p>Perch shows what uses your CPU, memory, disk and network, and lists processes that are
+    running but no longer used so you can stop them.</p>
+    <ul>
+      <li>Graphs of the last 5 minutes, hour or 12 hours, in total or by app</li>
+      <li>Apps and processes, sortable and searchable, with those left unused marked</li>
+      <li>CPU, memory, GPU, disk, network, temperature and battery, each on one screen</li>
+      <li>Startup apps, installed apps and keep awake</li>
+      <li>Desktop, security and VPN processes cannot be stopped by mistake</li>
+    </ul>
+  </description>
+  <developer id="org.perch">
+    <name>Perch contributors</name>
+  </developer>
+  <launchable type="desktop-id">org.perch.Perch.desktop</launchable>
+  <icon type="stock">org.perch.Perch</icon>
+  <categories>
+    <category>System</category>
+    <category>Monitor</category>
+  </categories>
+  <provides>
+    <binary>perch</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.2.3" date="2026-12-24">
+      <description>
+        <p>Sharp words and lines in every graph at screen scales such as 125%.</p>
+      </description>
+    </release>
+    <release version="0.2.2" date="2026-12-24">
+      <description>
+        <p>Smooth scrolling on every page: the window now draws with the graphics chip.</p>
+      </description>
+    </release>
+    <release version="0.2.1" date="2026-12-24">
+      <description>
+        <p>Taller graphs in the sidebar, a quieter Overview with Edit cards moved to
+        Preferences, and a CPU scale that ends at 100%.</p>
+      </description>
+    </release>
+    <release version="0.2.0" date="2026-12-23">
+      <description>
+        <p>A new window with a page for each part of the computer, graphs that are already
+        full when it opens, startup and installed apps, keep awake, and a top bar where every
+        item has its own place.</p>
+      </description>
+    </release>
+    <release version="0.1.0" date="2026-12-23">
+      <description>
+        <p>First release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

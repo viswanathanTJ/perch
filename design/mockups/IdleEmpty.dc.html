@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Idle tab, empty state</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+body{margin:0}
+button,input{font:inherit}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.t{border-collapse:separate;border-spacing:0;overflow:clip;table-layout:fixed}
+.t td,.t th{border-bottom:1px solid rgba(255,255,255,0.07)}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
+.t tfoot td,.t tfoot th{border-bottom:0;border-top:1px solid rgba(255,255,255,0.12)}
+
+</style>
+</helmet>
+<div style="width: 1080px; height: 820px; box-sizing: border-box; display: flex; flex-direction: column; background: #242424; color: #f2f2f2; font-family: 'Inter', 'Adwaita Sans', 'Cantarell', system-ui, sans-serif; font-size: 13px; line-height: 1.35; font-variant-numeric: tabular-nums">
+<div style="height: 48px; flex-shrink: 0; box-sizing: border-box; display: flex; gap: 12px; align-items: center; justify-content: space-between; padding: 0 8px 0 16px; background: #2c2c2c; border-bottom: 1px solid rgba(0,0,0,0.4)">
+<div style="width: 220px; flex-shrink: 0; display: flex; gap: 8px; align-items: center; font-size: 13px; font-weight: 700; color: #e6e6e6"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" style="flex-shrink: 0"><rect x="0.5" y="0.5" width="17" height="17" rx="5" fill="#1c3a5e"></rect><circle cx="9" cy="6.9" r="3" fill="#78aeed"></circle><path d="M4 12.6h10" stroke="#f2f2f2" stroke-width="1.8" stroke-linecap="round"></path></svg><span>Perch</span></div>
+<div style="display: flex; gap: 4px; align-items: center"><button type="button" aria-pressed="false" style="display: flex; gap: 7px; align-items: center; height: 32px; padding: 0 12px; border: 0; border-radius: 8px; background: transparent; color: #c8c8c8; font-size: 13px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><rect x="4" y="4" width="8" height="8" rx="1.5"></rect><path d="M6.5 1.8v2.2M9.5 1.8v2.2M6.5 12v2.2M9.5 12v2.2M1.8 6.5H4M1.8 9.5H4M12 6.5h2.2M12 9.5h2.2"></path></svg><span>CPU</span></button><button type="button" aria-pressed="false" style="display: flex; gap: 7px; align-items: center; height: 32px; padding: 0 12px; border: 0; border-radius: 8px; background: transparent; color: #c8c8c8; font-size: 13px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><rect x="1.5" y="4.5" width="13" height="6" rx="1.2"></rect><path d="M4 10.5v2M7 10.5v2M10 10.5v2M12.5 10.5v2M4.5 7.5h1M7.5 7.5h1M10.5 7.5h1"></path></svg><span>Memory</span></button><button type="button" aria-pressed="false" style="display: flex; gap: 7px; align-items: center; height: 32px; padding: 0 12px; border: 0; border-radius: 8px; background: transparent; color: #c8c8c8; font-size: 13px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><ellipse cx="8" cy="4.2" rx="5.2" ry="2.2"></ellipse><path d="M2.8 4.2v7.6c0 1.2 2.3 2.2 5.2 2.2s5.2-1 5.2-2.2V4.2M2.8 8c0 1.2 2.3 2.2 5.2 2.2s5.2-1 5.2-2.2"></path></svg><span>Disk</span></button><button type="button" aria-pressed="false" style="display: flex; gap: 7px; align-items: center; height: 32px; padding: 0 12px; border: 0; border-radius: 8px; background: transparent; color: #c8c8c8; font-size: 13px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M5 13.5v-11M2 5.5l3-3 3 3M11 2.5v11M8 10.5l3 3 3-3"></path></svg><span>Network</span></button><button type="button" aria-pressed="true" style="display: flex; gap: 7px; align-items: center; height: 32px; padding: 0 12px; border: 0; border-radius: 8px; background: rgba(255,255,255,0.13); color: #f2f2f2; font-size: 13px; font-weight: 600; cursor: pointer"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><circle cx="8" cy="8" r="5.5" stroke-dasharray="2.4 2.4"></circle><path d="M8 5.5v3M8 10.6v.1"></path></svg><span>Idle</span></button></div>
+<div style="width: 340px; flex-shrink: 0; display: flex; gap: 6px; align-items: center; justify-content: flex-end">
+<label style="display: flex; gap: 7px; align-items: center; width: 130px; height: 30px; box-sizing: border-box; padding: 0 10px; border-radius: 8px; background: rgba(255,255,255,0.08); color: #a6a6a6"><span class="sr">Search processes</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><circle cx="7" cy="7" r="4.5"></circle><path d="M10.5 10.5 14 14"></path></svg><input type="search" placeholder="Search" style="width: 100%; min-width: 0; border: 0; outline: 0; padding: 0; background: transparent; color: #f2f2f2; font-size: 13px"></label>
+<button type="button" disabled aria-label="Stop the selected process" style="width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; border: 0; border-radius: 8px; background: transparent; cursor: pointer; color: #8f8f8f; cursor: default"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7"></path></svg></button>
+<button type="button" aria-label="Menu" style="width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; border: 0; border-radius: 8px; background: transparent; cursor: pointer; color: #f2f2f2"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"></path></svg></button>
+<button type="button" aria-label="Close" style="width: 24px; height: 24px; margin: 0 6px 0 4px; display: flex; align-items: center; justify-content: center; border: 0; border-radius: 50%; background: rgba(255,255,255,0.12); color: #f2f2f2; cursor: pointer"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7"></path></svg></button>
+</div>
+</div>
+<div style="flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 12px; padding: 12px 20px 0">
+<div style="flex: 1 1 auto; display: flex; flex-direction: column; gap: 14px; align-items: center; justify-content: center; text-align: center; padding-bottom: 40px">
+<div style="width: 84px; height: 84px; border-radius: 50%; background: rgba(91,200,175,0.13); color: #5bc8af; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M3 8.5 6.5 12 13 4.5"></path></svg></div>
+<h1 style="margin: 6px 0 0; font-size: 22px; font-weight: 700">Nothing idle — nice</h1>
+<div style="width: 440px; font-size: 14px; line-height: 1.5; color: #c8c8c8">Everything that is running has a terminal, a window or recent activity. Perch keeps checking while this window is open.</div>
+<div style="display: flex; gap: 8px; align-items: center; margin-top: 6px; padding: 8px 14px; border-radius: 10px; background: #2e2e2e; font-size: 12.5px; color: #c8c8c8"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><circle cx="8" cy="8" r="6"></circle><path d="M8 7.2v4M8 4.8v.2"></path></svg><span>Last cleanup 2 min ago: 8 processes stopped, 1.6 GB given back</span></div>
+<a href="Settings.dc.html" style="display: inline-flex; align-items: center; height: 34px; padding: 0 16px; margin-top: 6px; border-radius: 7px; background: rgba(255,255,255,0.11); color: #f2f2f2; font-size: 12.5px; font-weight: 600; text-decoration: none">What counts as idle?</a>
+</div>
+</div>
+
+<div style="height: 30px; flex-shrink: 0; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; padding: 0 20px; border-top: 1px solid rgba(255,255,255,0.08); font-size: 12px; color: #a6a6a6"><div style="display: flex; gap: 7px; align-items: center"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><circle cx="8" cy="8" r="6"></circle><path d="M8 7.2v4M8 4.8v.2"></path></svg><span>Memory = RAM + swap; shared memory counted per process</span></div><div>Updated 2 s ago</div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1080, "height": 820}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

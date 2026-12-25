@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Perch prototype</title>
+<meta name="claude:search" content="Clickable design prototype of Perch, a system monitor for GNOME desktops. Browse the overview, the apps list, CPU, memory, GPU, disk, network and battery pages, preferences and the top bar hover panels, in light and dark, with sample data.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="icons"></defs></svg>
+<header id="panel" aria-label="GNOME top bar (sample)">
+  <div class="zone" data-zone="left"><span class="fake">Activities</span></div>
+  <div class="zone" data-zone="center"><span class="fake" id="clock"></span></div>
+  <div class="zone" data-zone="right"><span class="fake" id="tray"></span></div>
+</header>
+<div id="pop" hidden></div>
+<main id="desk">
+  <section id="win" aria-label="Perch window">
+    <nav id="side" aria-label="Pages"></nav>
+    <div id="main">
+      <div id="head"></div>
+      <div id="banner" hidden></div>
+      <div id="view" tabindex="-1"></div>
+      <div id="toast" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+</main>
+<footer id="proto" aria-label="Prototype controls">
+  <span>Prototype with sample data</span>
+  <label>Situation <select id="scene">
+    <option value="ok">Normal day</option><option value="full">Memory nearly full</option>
+    <option value="login">After an update</option><option value="off">Service stopped</option></select></label>
+  <label>Theme <select id="theme2"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+</footer>
+<dialog id="dlg"></dialog>
+<script src="app.js"></script>
+</body></html>
