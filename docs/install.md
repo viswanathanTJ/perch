@@ -5,13 +5,13 @@ Needs GNOME 45 or newer.
 ## Ubuntu
 
 ```sh
-sudo apt install ./perch_0.2.3-1_amd64.deb
+sudo apt install ./perch_0.2.4-1_amd64.deb
 ```
 
 ## Fedora
 
 ```sh
-sudo dnf install ./perch-0.2.3-1.fc44.x86_64.rpm
+sudo dnf install ./perch-0.2.4-1.fc44.x86_64.rpm
 ```
 
 ## Turn it on

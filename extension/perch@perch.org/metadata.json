@@ -2,6 +2,6 @@
   "uuid": "perch@perch.org",
   "name": "Perch",
   "description": "CPU, memory, network speed and internet health in the top bar. Needs the perchd service, which ships with Perch.",
-  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
   "version-name": "0.2.0"
 }

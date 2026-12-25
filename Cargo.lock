@@ -793,7 +793,7 @@ checksum = "f38d5652c16fde515bb1ecef450ab0f6a219d619a7274976324d5e377f7dceba"
 
 [[package]]
 name = "perch"
-version = "0.2.3"
+version = "0.2.4"
 dependencies = [
  "gtk4",
  "libadwaita",
@@ -804,7 +804,7 @@ dependencies = [
 
 [[package]]
 name = "perch-proto"
-version = "0.2.3"
+version = "0.2.4"
 dependencies = [
  "serde",
  "serde_json",
@@ -812,7 +812,7 @@ dependencies = [
 
 [[package]]
 name = "perchd"
-version = "0.2.3"
+version = "0.2.4"
 dependencies = [
  "libc",
  "perch-proto",

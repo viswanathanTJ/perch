@@ -454,8 +454,12 @@ struct Points<'a> {
 
 impl Points<'_> {
     fn each(&self) -> impl Iterator<Item = Option<f32>> + '_ {
-        (self.end.saturating_sub(POINTS - 1)..=self.end)
-            .map(|bucket| self.line.at(self.timeline, self.range, bucket, self.live))
+        // Soon after boot some points would be from before bucket 0: those are empty, so
+        // that the last one is always now.
+        (1..=POINTS).map(|i| {
+            let bucket = (self.end + i).checked_sub(POINTS)?;
+            self.line.at(self.timeline, self.range, bucket, self.live)
+        })
     }
 
     fn any(&self) -> bool {
@@ -602,6 +606,21 @@ mod tests {
         assert_eq!(day.temperatures[0].label, "Processor");
         assert_eq!(tail(&day.temperatures[0].values, 1), [Some(60.0)]);
         assert_eq!(tail(&day.gpu, 1), [None]);
+    }
+
+    #[test]
+    fn a_computer_just_started_has_every_point_too() {
+        let mut r = Recorder::default();
+        // Four minutes after boot there are fewer buckets than points, in every range.
+        for s in (200..240).step_by(2) {
+            r.record(s * 1000, 2000, &cpu(10.0));
+        }
+        for (range, measured) in Range::ALL.into_iter().zip([16, 2, 1]) {
+            let read = r.read(range, 238_000, 0);
+            assert!(tail(&read.cpu, measured).iter().all(|p| *p == Some(10.0)));
+            assert_eq!(read.cpu.iter().flatten().count(), measured);
+            assert_eq!(read.threads[0].len(), HISTORY_POINTS);
+        }
     }
 
     #[test]

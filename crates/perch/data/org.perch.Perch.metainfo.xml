@@ -30,6 +30,11 @@
   </provides>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="0.2.4" date="2026-12-25">
+      <description>
+        <p>Works with GNOME 51. Graphs show the right times soon after the computer starts.</p>
+      </description>
+    </release>
     <release version="0.2.3" date="2026-12-24">
       <description>
         <p>Sharp words and lines in every graph at screen scales such as 125%.</p>
