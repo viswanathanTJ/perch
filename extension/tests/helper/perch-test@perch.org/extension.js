@@ -154,7 +154,9 @@ function buttonState(button) {
 
 export default class PerchTestHelper extends Extension {
     enable() {
-        const seat = Clutter.get_default_backend().get_default_seat();
+        // GNOME 51 has no global Clutter backend; before 47 there is no other.
+        const backend = Clutter.get_default_backend?.() ?? global.stage.get_context().get_backend();
+        const seat = backend.get_default_seat();
         this._pointer = seat.create_virtual_device(Clutter.InputDeviceType.POINTER_DEVICE);
         this._keyboard = seat.create_virtual_device(Clutter.InputDeviceType.KEYBOARD_DEVICE);
         this._interface = new Gio.Settings({schema_id: 'org.gnome.desktop.interface'});

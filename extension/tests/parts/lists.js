@@ -121,10 +121,11 @@ function confirming(fake) {
     h.hover('cpu', 'Editor');
     const before = names().join();
     const ids = fake.top[0].ids.join();
+    const focused = h.state().focus;
 
     press('Editor');
     check('the first press asks "Sure?"', row('Editor').button.label === 'Sure?' && !fake.stops.length, row('Editor'));
-    check('a click takes no keyboard focus from the window', h.state().focus === null && h.state().modal === 0, h.state().focus);
+    check('a click takes no keyboard focus from the window', h.state().focus === focused && h.state().modal === 0, h.state().focus);
     check('and is spoken', row('Editor').button.spoken === 'Press again to stop Editor', row('Editor').button);
     press('Editor');
     check('a double click does not confirm', row('Editor').button.label === 'Sure?' && !fake.stops.length, fake.stops);

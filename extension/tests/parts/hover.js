@@ -13,12 +13,14 @@ function hovering() {
     const {check, expect, state, popover, move, away} = h;
     away();
     h.sleep(100);
+    // Closing the overview leaves the focus on it in GNOME 51, and on nothing before.
+    const focused = state().focus;
     move(...h.hotspot('network'));
     h.sleep(80);
     check('the popover waits before opening', !popover());
     expect('hovering the network meter opens the popover', () => popover()?.texts.includes('Firefox'));
     check('opening takes no grab', state().modal === 0, state().modal);
-    check('and no keyboard focus', state().focus === null, state().focus);
+    check('and no keyboard focus', state().focus === focused, state().focus);
     const p = popover();
     check('popover is under the panel, on screen', p.x >= 0 && p.x + p.w <= 1440 && p.y >= state().indicator.h && p.card.y > p.y, p);
     check('a rounded, nearly opaque card', p.radius === 18 && p.opacity >= 0.95 && p.opacity < 1, {radius: p.radius, opacity: p.opacity});

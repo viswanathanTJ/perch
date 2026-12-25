@@ -18,7 +18,7 @@ Show at a glance what uses CPU, memory, GPU, disk, network and battery, find pro
 Finds forgotten programs and says why each one counts as forgotten, without root.
 
 ## Capabilities and Constraints
-- Ubuntu and Fedora, GNOME 45 to 50, libadwaita 1.5 widgets.
+- Ubuntu and Fedora, GNOME 45 to 51, libadwaita 1.5 widgets.
 - Every action works from the keyboard.
 - Protected apps can never be stopped. Stopping needs a second press.
 - Root is optional, asked for in the app, and only reads.
