@@ -1,7 +1,7 @@
 <p align="center"><img src="crates/perch/data/icons/hicolor/scalable/apps/org.perch.Perch.svg" width="96" alt=""></p>
 <h1 align="center">Perch</h1>
-<p align="center"><b>A feather-light, blazing-fast system monitor that lives in your GNOME top bar.</b><br>
-See what is eating your laptop. Stop it right there. Written in Rust.</p>
+<p align="center"><b>PC slow, and no idea why? Look up, hover, stop it.</b><br>
+A feather-light, blazing-fast system monitor for Linux that lives in your GNOME top bar. Written in Rust.</p>
 <p align="center">
 <a href="https://github.com/viswanathanTJ/perch/releases/latest"><b>Download</b></a> ·
 <a href="#install">Install</a> ·
@@ -9,18 +9,22 @@ See what is eating your laptop. Stop it right there. Written in Rust.</p>
 <a href="#for-developers">For developers</a>
 </p>
 
-<p align="center"><a href="docs/media/perch.mp4"><img src="docs/media/perch.webp" width="860" alt="Perch in 24 seconds: CPU climbs to 97% in the top bar, hovering shows the app behind it, and Stop brings it back to 13%"></a><br>
+<p align="center"><a href="docs/media/perch.mp4"><img src="docs/media/perch.webp" width="860" alt="Perch in 24 seconds: a slow PC and a task manager that will not respond, then Perch: CPU is at 97% in the top bar, hovering shows the app behind it, and Stop brings it back to 13%"></a><br>
 <sub>Click for the full video, with sound. Every picture here is the real app with made-up data.</sub></p>
 
 ## Why I built it
 
-I wanted two things that my desktop did not give me:
+My PC would slow down and I had no idea why. The usual advice is to open a task manager, but on a struggling
+computer that is slow too. Then you still have to find the right process and work out how to stop it.
 
-1. **Live icons in the top bar.** CPU, memory, temperature and network speed, always in view, in the style I like.
-2. **A quick way to stop heavy apps.** No terminal, no hunting for process IDs. Hover, see what is heavy, press **Stop**.
+I wanted the answer to be on screen already:
 
-The last push was a laptop whose swap was 11 GB full. The cause turned out to be development servers still
-running days after their terminals had been closed. Nothing on the desktop pointed at them.
+1. **Look up.** CPU, memory, temperature and network speed are always in the top bar. CPU and memory turn red when they run high.
+2. **Hover.** See which app is causing it.
+3. **Stop it.** One press, and one more to confirm. No terminal, no hunting for process IDs.
+
+Nothing heavy runs without you knowing. That includes the apps you forgot: on one laptop with 11 GB of swap in use,
+a big part of it was development servers still running days after their terminals had been closed.
 
 A monitor that slows the computer down would defeat the purpose, so Perch is written in **Rust** and built to use
 next to nothing:
@@ -93,25 +97,38 @@ memory they still hold.
 
 ## Install
 
-| Your system | Package |
-|---|---|
-| Fedora 44 and 45 | `perch-0.2.4-1.fc44.x86_64.rpm` |
-| Ubuntu 26.04 | `perch_0.2.4-1_amd64.deb` |
+Perch works on Linux with **GNOME 45 or newer**, whichever distribution you use. GNOME is needed because the top bar
+icons are a GNOME extension. The `.rpm` and `.deb` are for 64-bit Intel and AMD computers.
 
-Both are for 64-bit Intel and AMD computers with GNOME 45 or newer. On anything else,
-[build it yourself](#build-the-packages).
-
-**Fedora**
+**Fedora** 44 and 45
 
 ```sh
 sudo dnf install https://github.com/viswanathanTJ/perch/releases/download/v0.2.4/perch-0.2.4-1.fc44.x86_64.rpm
 ```
 
-**Ubuntu**
+**Ubuntu** 26.04
 
 ```sh
 curl -LO https://github.com/viswanathanTJ/perch/releases/download/v0.2.4/perch_0.2.4-1_amd64.deb
 sudo apt install ./perch_0.2.4-1_amd64.deb
+```
+
+**Arch Linux**, and distributions based on it
+
+```sh
+curl -LO https://raw.githubusercontent.com/viswanathanTJ/perch/main/packaging/arch/PKGBUILD
+makepkg -si
+```
+
+**Any other distribution**
+
+You need Rust, and the development files for GTK 4 and libadwaita 1.5 or newer.
+
+```sh
+git clone --branch v0.2.4 https://github.com/viswanathanTJ/perch
+cd perch
+cargo build --release --locked
+sudo sh packaging/stage.sh /
 ```
 
 ### Set it up
@@ -171,7 +188,14 @@ To upgrade, install the newer package the same way, then log out and in. To remo
 gnome-extensions disable perch@perch.org
 systemctl --user stop perchd
 perchd --purge              # optional: also deletes your settings, history and logs
-sudo dnf remove perch       # Ubuntu: sudo apt remove perch
+sudo dnf remove perch       # Ubuntu: sudo apt remove perch   Arch: sudo pacman -R perch
+```
+
+If you installed it with `stage.sh`, run this in the same folder instead of the last line:
+
+```sh
+files=$(mktemp -d) && sh packaging/stage.sh "$files"
+(cd "$files" && find . -type f -printf '/%P\0') | sudo xargs -0 rm -f
 ```
 
 ### If something is wrong
@@ -191,6 +215,7 @@ sudo dnf remove perch       # Ubuntu: sudo apt remove perch
 - Every stop is written to `~/.local/state/perch/actions.log` on your computer.
 - Network use by app counts your own TCP traffic only, so it needs no administrator rights.
 - SATA drive health is not read; NVMe is.
+- **Installed** shows package sizes for RPM, Deb, Snap and Flatpak, but not yet for Arch packages.
 
 ## For developers
 
@@ -214,7 +239,7 @@ and stopping happens in Rust, outside the desktop's own process, so a slow scan 
 | `crates/perch/` | The GTK 4 and libadwaita window |
 | `crates/proto/` | Data types and settings that both share |
 | `extension/` | The GNOME Shell extension and its tests |
-| `packaging/`, `scripts/` | `.rpm` and `.deb` builds, install checks, development containers |
+| `packaging/`, `scripts/` | `.rpm`, `.deb` and Arch packages, install checks, development containers |
 | `docs/` | [Install guide](docs/install.md), [brief](docs/brief.md) and [plan](docs/plan.md) |
 | `design/` | The approved design (open `design/glass/index.html`) and earlier mockups |
 
@@ -290,6 +315,9 @@ gh run watch "$run" --exit-status
 gh run download "$run" --dir dist/release
 gh release create v0.2.4 dist/release/*/perch* --target main --title "Perch 0.2.4" --notes-file notes.md
 ```
+
+7. Set the new `pkgver` in `packaging/arch/PKGBUILD`, and its checksum with `updpkgsums`. It builds from the release,
+   so this comes last.
 
 ## License
 

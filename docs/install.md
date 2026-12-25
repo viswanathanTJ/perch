@@ -1,8 +1,8 @@
 # Install Perch
 
-Needs GNOME 45 or newer. Get the package for your system from the
-[latest release](https://github.com/viswanathanTJ/perch/releases/latest): the `.rpm` is for Fedora 44 and 45,
-the `.deb` for Ubuntu 26.04.
+Works on Linux with GNOME 45 or newer. The [latest release](https://github.com/viswanathanTJ/perch/releases/latest)
+has an `.rpm` for Fedora 44 and 45 and a `.deb` for Ubuntu 26.04. For any other distribution, see
+[Install](../README.md#install) in the README.
 
 ## Ubuntu
 
@@ -14,6 +14,13 @@ sudo apt install ./perch_0.2.4-1_amd64.deb
 
 ```sh
 sudo dnf install ./perch-0.2.4-1.fc44.x86_64.rpm
+```
+
+## Arch Linux
+
+```sh
+curl -LO https://raw.githubusercontent.com/viswanathanTJ/perch/main/packaging/arch/PKGBUILD
+makepkg -si
 ```
 
 ## Turn it on
@@ -51,7 +58,7 @@ systemctl --user stop perchd
 perchd --purge                 # optional
 ```
 
-Then `sudo apt remove perch` on Ubuntu, or `sudo dnf remove perch` on Fedora.
+Then `sudo apt remove perch` on Ubuntu, `sudo dnf remove perch` on Fedora, or `sudo pacman -R perch` on Arch.
 The package manager never touches your home folder.
 
 ## Build the packages yourself
